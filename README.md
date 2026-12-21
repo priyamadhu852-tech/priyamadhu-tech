@@ -41,3 +41,24 @@ and build useful real-world applications.
 
 ## ✨ My Motto
 Keep Learning. Keep Building. 🚀
+## 🌍 My Featured Project
+
+### ✈️ TravelMate – Travel Management Website
+
+A web-based travel management platform designed to help users plan and organize their trips.
+
+**Features:**
+- Explore Indian tourist destinations.
+- Choose transportation options.
+- Find hotels and food options.
+- Simulated booking and payment system.
+
+**Technologies Used:**
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- Bootstrap
+
+**Project Status:** 🚧 In Development
