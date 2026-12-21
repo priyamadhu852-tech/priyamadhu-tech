@@ -45,15 +45,15 @@ Keep Learning. Keep Building. 🚀
 
 ### ✈️ TravelMate – Travel Management Website
 
-A web-based travel management platform designed to help users plan and organize their trips.
+A BCA final-year project currently under development.
 
-**Features:**
-- Explore Indian tourist destinations.
-- Choose transportation options.
-- Find hotels and food options.
-- Simulated booking and payment system.
+**Planned Features:**
+- Indian tourist destinations
+- Transportation options
+- Hotel and food information
+- Simulated booking and payment
 
-**Technologies Used:**
+**Technology Stack:**
 - HTML
 - CSS
 - JavaScript
@@ -61,4 +61,9 @@ A web-based travel management platform designed to help users plan and organize 
 - MySQL
 - Bootstrap
 
-**Project Status:** 🚧 In Development
+**Current Progress:**
+- Database creation started
+- Database tables created
+- Website development upcoming
+
+**Status:** 🚧 In Progress
